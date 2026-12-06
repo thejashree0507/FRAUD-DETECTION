@@ -1,0 +1,54 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.header h1 { margin: 10px 0 5px; }
+.header p { color: #94a3b8; font-size: 0.9rem; }
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 5px;
+}
+
+button {
+    width: 98%;
+    padding: 12px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.safe { background: #064e3b; border: 1px solid #10b981; color: #34d399; }
+.fraud { background: #7f1d1d; border: 1px solid #ef4444; color: #f87171; }
